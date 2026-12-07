@@ -1,0 +1,4 @@
+min_support,min_count,apriori_itemsets,fpgrowth_itemsets,eclat_itemsets,apriori_s,fpgrowth_s,eclat_s,all_agree
+0.03,495,179,179,179,1.099,2.607,0.405,True
+0.02,330,481,481,481,2.58,4.974,2.364,True
+0.01,165,2659,2659,2659,7.802,9.835,5.831,True
